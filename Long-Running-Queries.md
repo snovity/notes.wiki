@@ -1,4 +1,4 @@
-Do not run in looker or against read replica since you won't see relevant data.
+Do not run in against read replica since you won't see relevant data.
 
 Listing:
 ```sql
