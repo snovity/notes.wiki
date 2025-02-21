@@ -1,7 +1,10 @@
+To see which queries `psql` is running under the hood do
 ```
 \set ECHO_HIDDEN on
 \d table_name
 ```
+
+Take queries and run yourself, for example 
 
 get table id
 ```sql
