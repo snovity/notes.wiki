@@ -22,7 +22,7 @@ Killing, for instance if something is "idle in transaction" for hours
 SELECT pg_terminate_backend(__pid__);
 ```
 
-Seeing which queries are block by which queries
+Seeing which queries are blocked by which queries
 ```sql
 SELECT pid, pg_blocking_pids(pid) AS blocked_by, query AS blocked_query
 FROM pg_stat_activity
