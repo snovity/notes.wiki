@@ -40,7 +40,8 @@ a. Find inactive replications slots:
 SELECT slot_name FROM pg_replication_slots WHERE active='f';
 ```
 
-```
+
 b. Drop inactive replication slots:
-```
+```sql
 SELECT pg_drop_replication_slot('slot_name');
+```
