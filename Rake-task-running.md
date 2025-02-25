@@ -2,13 +2,13 @@
 
 From shell
 ```bash
-rake gondor:backfill_user_qual_granted
+rake namespace_name:task_name
 ```
 
 From rails console
 ```ruby
 Rails.application.load_tasks
-Rake::Task['gondor:backfill_user_qual_granted'].invoke
+Rake::Task['namespace_name:task_name'].invoke
 ```
 
 # With args
