@@ -13,6 +13,6 @@ Rake::Task['namespace_name:task_name'].invoke
 
 # With args
 
-```
+```ruby
 Rake::Task['namespace_name:task_name'].invoke('your_first_arg')
 ```
