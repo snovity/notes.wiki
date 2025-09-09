@@ -13,4 +13,6 @@ Rake::Task['namespace_name:task_name'].invoke
 
 # With args
 
-TODO
+```
+Rake::Task['namespace_name:task_name'].invoke('your_first_arg')
+```
